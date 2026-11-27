@@ -76,6 +76,20 @@ Compose startup, container startup, container smoke tests, and volume removal.
 The Founder owns Standard/Demo Docker startup, browser acceptance, data backup,
 Demo reset, return-to-Standard verification, and the merge decision.
 
+## Quant and Governance Principles
+
+- Never claim a strategy is profitable without evidence.
+- Avoid look-ahead and survivorship bias where applicable.
+- Distinguish research, backtesting, Paper Trading, and future live execution.
+- Risk and audit context matter as much as return metrics.
+- Lifecycle proposals remain non-executing.
+- Human review records are governance evidence, not proof that execution occurred.
+- Product guidance must not become strategy ranking, approval, or capital advice.
+- Paper Job success is an operational outcome, not a financial conclusion.
+- Portfolio-review approval is governance evidence, not capital allocation,
+  account mutation, order authorization, or execution.
+- Portfolio-review scenario weights are assumptions, not Paper Account holdings.
+
 ## Authority Chain Through M35
 
 ```text
@@ -102,10 +116,17 @@ M31 immutable ledger/account authority
 
 ## Definition of Done
 
-A task is complete only when scope matches the authoritative Issue, documentation
-matches behavior, assumptions and limitations are explicit, authority boundaries
-remain intact, required verification passes, the PR is Ready for review, and the
-PR is not merged by Codex or the CTO.
+A task is complete only when:
+
+- scope matches the authoritative Issue;
+- deterministic tests are included where appropriate;
+- documentation matches behavior;
+- assumptions and limitations are explicit;
+- authority boundaries remain intact;
+- required verification passes;
+- approved static checks pass where applicable;
+- the PR is Ready for review; and
+- the PR is not merged by Codex or the CTO.
 
 ## Completed Foundations
 
